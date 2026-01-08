@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="th">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="description" content="ยินดีต้อนรับสู่เว็บไซต์ของเรา — หน้าเริ่มต้นที่เป็นมิตรและใช้งานง่าย" />
+		<title>ยินดีต้อนรับ</title>
+		<style>
+			:root{--bg:#0f1724;--card:#0b1220;--muted:#9aa4b2;--accent:#06b6d4;--glass:rgba(255,255,255,0.04)}
+			*{box-sizing:border-box}
+			html,body{height:100%;margin:0;font-family:Inter, Roboto, "Noto Sans Thai", system-ui, -apple-system, "Segoe UI", "Helvetica Neue", Arial; background:linear-gradient(180deg,#081022 0%, #071026 100%);color:#e6eef6}
+			.container{max-width:1100px;margin:0 auto;padding:32px}
+			header{display:flex;align-items:center;justify-content:space-between;margin-bottom:28px}
+			.brand{display:flex;gap:12px;align-items:center}
+			.logo{width:44px;height:44px;border-radius:8px;background:linear-gradient(135deg,var(--accent),#7c3aed);display:inline-grid;place-items:center;font-weight:700}
+			nav a{color:var(--muted);text-decoration:none;margin-left:18px}
+			.hero{display:grid;grid-template-columns:1fr;gap:20px;align-items:center;padding:48px;border-radius:12px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));box-shadow:0 6px 24px rgba(2,6,23,0.6)}
+			h1{font-size:2.2rem;margin:0 0 6px}
+			p.lead{color:var(--muted);margin:0 0 12px}
+			.btn{display:inline-block;padding:10px 16px;border-radius:8px;background:var(--accent);color:#042027;text-decoration:none;font-weight:600}
+			.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:28px}
+			.card{background:var(--card);padding:18px;border-radius:10px;border:1px solid rgba(255,255,255,0.03)}
+			.muted{color:var(--muted);font-size:0.95rem}
+			footer{margin-top:40px;color:var(--muted);font-size:0.9rem;text-align:center}
+			@media(min-width:720px){.hero{grid-template-columns:1fr 380px}h1{font-size:2.6rem}}
+			/* small utility */
+			.center{display:flex;align-items:center;gap:12px}
+			input,textarea{width:100%;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit}
+		</style>
+	</head>
+	<body>
+		<div class="container">
+			<header>
+				<div class="brand">
+					<div class="logo" aria-hidden>WS</div>
+					<div>
+						<div style="font-weight:700">เว็บไซต์ตัวอย่าง</div>
+						<div class="muted" style="font-size:0.85rem">ยินดีต้อนรับ</div>
+					</div>
+				</div>
+				<nav aria-label="เมนูหลัก">
+					<a href="#features">คุณสมบัติ</a>
+					<a href="#about">เกี่ยวกับ</a>
+					<a href="#contact">ติดต่อ</a>
+				</nav>
+			</header>
+
+			<main>
+				<section class="hero" aria-labelledby="welcome-heading">
+					<div>
+						<h1 id="welcome-heading">ยินดีต้อนรับสู่เว็บไซต์ของเรา 👋</h1>
+						<p class="lead">เราสร้างเว็บที่เร็ว เรียบง่าย และเข้าถึงได้ เพื่อช่วยให้ผู้เยี่ยมชมรับข้อมูลสำคัญได้อย่างรวดเร็ว</p>
+						<p class="muted">เริ่มสำรวจได้โดยคลิกปุ่มด้านล่าง หรือเลื่อนดูคุณสมบัติด้านล่าง</p>
+						<div style="margin-top:14px">
+							<a class="btn" href="#features">เริ่มที่นี่</a>
+						</div>
+					</div>
+
+					<aside class="card" aria-hidden="true">
+						<h3 style="margin-top:0">เกี่ยวกับหน้า</h3>
+						<p class="muted">นี่คือหน้าเริ่มต้นที่ออกแบบให้ดูทันสมัย รองรับมือถือ และแก้ไขได้ง่าย</p>
+						<ul class="muted" style="padding-left:18px;margin:12px 0">
+							<li>HTML, CSS แบบฝัง</li>
+							<li>รองรับภาษาไทย</li>
+							<li>เข้าถึงง่ายและปรับแต่งได้</li>
+						</ul>
+						<a href="#contact" class="muted">ติดต่อเรา →</a>
+					</aside>
+				</section>
+
+				<section id="features" style="margin-top:28px">
+					<h2>คุณสมบัติหลัก</h2>
+					<div class="grid">
+						<div class="card"><strong>เร็ว</strong><p class="muted">โหลดเร็วด้วยโครงสร้างเบา</p></div>
+						<div class="card"><strong>ตอบสนอง</strong><p class="muted">ออกแบบเพื่อมือถือและเดสก์ท็อป</p></div>
+						<div class="card"><strong>ปรับแต่งง่าย</strong><p class="muted">แก้ไขข้อความและสไตล์ได้ตามต้องการ</p></div>
+					</div>
+				</section>
+
+				<section id="about" style="margin-top:28px">
+					<h2>เกี่ยวกับเรา</h2>
+					<div class="card">
+						<p class="muted">เราช่วยออกแบบและพัฒนาเว็บไซต์ที่เข้าใจง่าย ปลอดภัย และใช้งานได้ดีบนทุกอุปกรณ์ หากคุณต้องการหน้าเพิ่มเติม โปรดติดต่อเราในส่วนด้านล่าง</p>
+					</div>
+				</section>
+
+				<section id="contact" style="margin-top:28px">
+					<h2>ติดต่อ</h2>
+					<div class="grid">
+						<div class="card">
+							<form action="mailto:you@example.com" method="post" enctype="text/plain" aria-label="ฟอร์มติดต่อ">
+								<label class="muted">ชื่อ</label>
+								<input type="text" name="name" placeholder="ชื่อของคุณ" required />
+								<label class="muted" style="margin-top:8px">อีเมล</label>
+								<input type="email" name="email" placeholder="you@example.com" required />
+								<label class="muted" style="margin-top:8px">ข้อความ</label>
+								<textarea name="message" rows="4" placeholder="เขียนข้อความถึงเรา"></textarea>
+								<div style="margin-top:10px"><button class="btn" type="submit">ส่งข้อความ</button></div>
+							</form>
+						</div>
+
+						<div class="card">
+							<h3 style="margin-top:0">ข้อมูลติดต่อ</h3>
+							<p class="muted">อีเมล: <a href="mailto:you@example.com" class="muted">you@example.com</a></p>
+							<p class="muted">โทร: 0x-xxx-xxxx</p>
+							<p class="muted">ที่อยู่: ตัวอย่างเมือง ประเทศตัวอย่าง</p>
+						</div>
+					</div>
+				</section>
+			</main>
+
+			<footer>
+				<div class="muted">© 2026 เว็บไซต์ตัวอย่าง — สร้างด้วยใจ</div>
+			</footer>
+		</div>
+
+		<script>
+			// smooth scroll for internal links
+			document.querySelectorAll('a[href^="#"]').forEach(a=>{
+				a.addEventListener('click', e=>{
+					const href = a.getAttribute('href');
+					if(href.length>1){
+						e.preventDefault();
+						document.querySelector(href).scrollIntoView({behavior:'smooth',block:'start'});
+					}
+				})
+			})
+		</script>
+	</body>
+</html>
+
